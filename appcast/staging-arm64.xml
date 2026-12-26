@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Kanna Staging</title>
     <item>
-      <title>Kanna Staging 4.2.3-staging.1</title>
-      <pubDate>Sat, 26 Dec 2026 11:35:58 +0000</pubDate>
-      <sparkle:version>2846</sparkle:version>
-      <sparkle:shortVersionString>4.2.3-staging.1</sparkle:shortVersionString>
+      <title>Kanna Staging 4.2.3-staging.2</title>
+      <pubDate>Sat, 26 Dec 2026 23:52:03 +0000</pubDate>
+      <sparkle:version>2847</sparkle:version>
+      <sparkle:shortVersionString>4.2.3-staging.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
       <kanna:protocol>6</kanna:protocol>
-      <enclosure url="https://github.com/tampopogk/kanna/releases/download/v4.2.3-staging.1/Kanna-Staging-4.2.3-staging.1-arm64.dmg" length="48977065" type="application/octet-stream" sparkle:edSignature="BdJ82LNvtAdsJAe853VD7B2COz+OH5NshT6wV0h56CgT/yacNKGCI8iOMOUBB4wJUm2XPChOqrYlU6CKDWPcCA=="></enclosure>
+      <enclosure url="https://github.com/tampopogk/kanna/releases/download/v4.2.3-staging.2/Kanna-Staging-4.2.3-staging.2-arm64.dmg" length="49111473" type="application/octet-stream" sparkle:edSignature="br7f7ZTYkNQxSTqKQmn2+Tix73835KDEC9LUHRP0nmEWgulX75vsgyUFEnIL0Vx61DEKifM9o/9wmeIP+FXlDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zX6UErPJnUC6BVoRGJdZOZ8PfxWG1h51ZIiA6S0W03aQzO3OzRQD1HbifrSkI7gtGUYbpzAR55aN1Xy2x6q0CQ==
+edSignature: u5BQwAaKvOSQnsoEH44mke5uOH4dxx/q4lJW91HQlBPUhf7TePlKYJ9dqFTcOXFL+2392WRFjfjg4mhFtsnXDA==
 length: 1163
 -->
